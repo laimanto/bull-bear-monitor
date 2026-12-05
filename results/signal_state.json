@@ -1,215 +1,215 @@
 {
  "variant": "V17",
- "data_through": "2026-12-03",
+ "data_through": "2026-12-04",
  "markets": {
   "AAPL": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.2964059387516481,
-   "end": "2026-12-03",
+   "pct": 0.294189194052793,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "AMZN": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.5609432024580993,
-   "end": "2026-12-03",
+   "pct": 0.504796814402796,
+   "end": "2026-12-04",
    "strength": "Poor"
   },
   "ARKQ": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.5250833995236893,
-   "end": "2026-12-03",
+   "pct": 0.5183783330677452,
+   "end": "2026-12-04",
    "strength": "Strong"
   },
   "BTC": {
-   "state": "BULL",
+   "state": "BEAR",
    "zone": "RED",
-   "pct": 0.85,
-   "end": "2026-12-03",
+   "pct": 0.31808699918600913,
+   "end": "2026-12-04",
    "strength": "Poor"
   },
   "ETH": {
-   "state": "BULL",
-   "zone": "AMBER",
-   "pct": 0.4454916772686482,
-   "end": "2026-12-03",
+   "state": "BEAR",
+   "zone": "RED",
+   "pct": 0.3387350615293686,
+   "end": "2026-12-04",
    "strength": "Poor"
   },
   "EWS": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.38458879541254376,
-   "end": "2026-12-03",
+   "pct": 0.3621518740826122,
+   "end": "2026-12-04",
    "strength": "Good"
   },
   "FTSE": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.3694877991249712,
-   "end": "2026-12-03",
+   "pct": 0.3666005974426066,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "GOLD": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.4989321715653675,
-   "end": "2026-12-02",
+   "pct": 0.5170546313425969,
+   "end": "2026-12-03",
    "strength": "Poor"
   },
   "GOOGL": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.630724289166763,
-   "end": "2026-12-03",
+   "pct": 0.6131754958244251,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "HK0005": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4763871677475849,
-   "end": "2026-12-03",
+   "pct": 0.69,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "HK0388": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.6670998267958163,
-   "end": "2026-12-03",
+   "pct": 0.6732825577865159,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "HK0700": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.31805318893281176,
-   "end": "2026-12-03",
+   "pct": 0.29716484912706675,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "HK0939": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.6321113640016944,
-   "end": "2026-12-03",
+   "pct": 0.5768215061156332,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "HK0941": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4357275722010394,
-   "end": "2026-12-03",
+   "pct": 0.4373343140895636,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "HK1800": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.055975715260604186,
-   "end": "2026-12-03",
+   "pct": 0.055218732795017766,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "HK1810": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.24122572327041591,
-   "end": "2026-12-03",
+   "pct": 0.24902797457069425,
+   "end": "2026-12-04",
    "strength": "Poor"
   },
   "HK9988": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.1298214842595432,
-   "end": "2026-12-03",
+   "pct": 0.11079672715441924,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "HSI": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.67971791762803,
-   "end": "2026-12-03",
+   "pct": 0.6858621772577833,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "KOSPI": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.15549812120217044,
-   "end": "2026-12-03",
-   "strength": "Fair"
+   "pct": 0.173968287040291,
+   "end": "2026-12-04",
+   "strength": "Good"
   },
   "META": {
-   "state": "BULL",
+   "state": "BEAR",
    "zone": "RED",
-   "pct": 0.85,
-   "end": "2026-12-03",
+   "pct": 0.3249973419399219,
+   "end": "2026-12-04",
    "strength": "Strong"
   },
   "MSFT": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.5344784675466904,
-   "end": "2026-12-03",
+   "pct": 0.65067559129733,
+   "end": "2026-12-04",
    "strength": "Strong"
   },
   "MU": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.5534153840967818,
-   "end": "2026-12-03",
+   "pct": 0.5532457195197247,
+   "end": "2026-12-04",
    "strength": "Fair"
   },
   "NDX": {
    "state": "BULL",
-   "zone": "GREEN",
-   "pct": 0.3167608568812179,
-   "end": "2026-12-03",
+   "zone": "AMBER",
+   "pct": 0.5510222545471725,
+   "end": "2026-12-04",
    "strength": "Strong"
   },
   "NIKKEI": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.2261587312264608,
-   "end": "2026-12-03",
+   "pct": 0.1750409110220672,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "NVDA": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.69,
-   "end": "2026-12-03",
-   "strength": "Fair"
+   "pct": 0.681613286661999,
+   "end": "2026-12-04",
+   "strength": "Good"
   },
   "SILVER": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.03330291603078439,
-   "end": "2026-12-03",
+   "pct": 0.030729028781707246,
+   "end": "2026-12-04",
    "strength": "Poor"
   },
   "SMH": {
    "state": "BEAR",
-   "zone": "AMBER",
-   "pct": 0.5750812327763009,
-   "end": "2026-12-03",
+   "zone": "RED",
+   "pct": 0.24023926617236557,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "SPX": {
    "state": "BEAR",
-   "zone": "AMBER",
-   "pct": 0.6368246990049139,
-   "end": "2026-12-03",
+   "zone": "RED",
+   "pct": 0.3380066360869194,
+   "end": "2026-12-04",
    "strength": "Good"
   },
   "TSLA": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.32869162154454057,
-   "end": "2026-12-03",
+   "pct": 0.22223085753011596,
+   "end": "2026-12-04",
    "strength": "Weak"
   },
   "WTI": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.2090105471418073,
-   "end": "2026-12-03",
+   "pct": 0.2132501241150297,
+   "end": "2026-12-04",
    "strength": "Strong"
   }
  }
