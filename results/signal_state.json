@@ -1,6 +1,6 @@
 {
  "variant": "V17",
- "data_through": "2026-12-09",
+ "data_through": "2026-12-10",
  "markets": {
   "AAPL": {
    "state": "BULL",
@@ -27,14 +27,14 @@
    "state": "BEAR",
    "zone": "RED",
    "pct": 0.30353829128530274,
-   "end": "2026-12-08",
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "ETH": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.31228125062379886,
-   "end": "2026-12-08",
+   "pct": 0.26366328065262845,
+   "end": "2026-12-09",
    "strength": "Poor"
   },
   "EWS": {
@@ -47,8 +47,8 @@
   "FTSE": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.3599271870156704,
-   "end": "2026-12-09",
+   "pct": 0.3561667801099777,
+   "end": "2026-12-10",
    "strength": "Fair"
   },
   "GOLD": {
@@ -159,7 +159,7 @@
   "NDX": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4952736115046162,
+   "pct": 0.4918262409468052,
    "end": "2026-12-09",
    "strength": "Strong"
   },
@@ -194,7 +194,7 @@
   "SPX": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.3150697924218545,
+   "pct": 0.31502116142270253,
    "end": "2026-12-09",
    "strength": "Good"
   },
