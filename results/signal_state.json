@@ -1,26 +1,26 @@
 {
  "variant": "V17",
- "data_through": "2026-12-08",
+ "data_through": "2026-12-09",
  "markets": {
   "AAPL": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.2319755880379117,
-   "end": "2026-12-08",
+   "pct": 0.226836240972127,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "AMZN": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.417166041017927,
-   "end": "2026-12-08",
+   "pct": 0.4143049999670192,
+   "end": "2026-12-09",
    "strength": "Poor"
   },
   "ARKQ": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.46000809800857745,
-   "end": "2026-12-08",
+   "pct": 0.5025508872933762,
+   "end": "2026-12-09",
    "strength": "Strong"
   },
   "BTC": {
@@ -40,176 +40,176 @@
   "EWS": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.33573798712161906,
-   "end": "2026-12-08",
+   "pct": 0.37455986536135755,
+   "end": "2026-12-09",
    "strength": "Good"
   },
   "FTSE": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.3625211249375215,
-   "end": "2026-12-08",
+   "pct": 0.3599271870156704,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "GOLD": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.5171384224339068,
-   "end": "2026-12-07",
+   "pct": 0.5181846042934555,
+   "end": "2026-12-08",
    "strength": "Poor"
   },
   "GOOGL": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.5794686592513603,
-   "end": "2026-12-08",
+   "pct": 0.5621538720978062,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "HK0005": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.659994592415051,
-   "end": "2026-12-08",
+   "pct": 0.69,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "HK0388": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.6831762937116951,
-   "end": "2026-12-08",
+   "pct": 0.6866451799322033,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "HK0700": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.2673451447312605,
-   "end": "2026-12-08",
+   "pct": 0.2532281637614524,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "HK0939": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.6713206314753987,
-   "end": "2026-12-08",
+   "pct": 0.675732015844654,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "HK0941": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4414189772302243,
-   "end": "2026-12-08",
+   "pct": 0.442907161067185,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "HK1800": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.05480723684940958,
-   "end": "2026-12-08",
+   "pct": 0.05445590186865257,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "HK1810": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.15190403580285627,
-   "end": "2026-12-08",
+   "pct": 0.16746176345340347,
+   "end": "2026-12-09",
    "strength": "Poor"
   },
   "HK9988": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.08970440354342923,
-   "end": "2026-12-08",
+   "pct": 0.08035955796868721,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "HSI": {
    "state": "BULL",
-   "zone": "AMBER",
-   "pct": 0.69,
-   "end": "2026-12-08",
+   "zone": "RED",
+   "pct": 0.85,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "KOSPI": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.18637806609940033,
-   "end": "2026-12-08",
-   "strength": "Fair"
+   "pct": 0.2312879934418679,
+   "end": "2026-12-09",
+   "strength": "Good"
   },
   "META": {
-   "state": "BEAR",
+   "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.9000000000000001,
-   "end": "2026-12-08",
+   "pct": 0.2264282355693894,
+   "end": "2026-12-09",
    "strength": "Strong"
   },
   "MSFT": {
    "state": "BULL",
-   "zone": "AMBER",
-   "pct": 0.6296118936682299,
-   "end": "2026-12-08",
+   "zone": "RED",
+   "pct": 0.85,
+   "end": "2026-12-09",
    "strength": "Strong"
   },
   "MU": {
    "state": "BEAR",
-   "zone": "AMBER",
-   "pct": 0.416150099370024,
-   "end": "2026-12-08",
+   "zone": "GREEN",
+   "pct": 0.8,
+   "end": "2026-12-09",
    "strength": "Fair"
   },
   "NDX": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.5912392357718004,
-   "end": "2026-12-08",
+   "pct": 0.4952736115046162,
+   "end": "2026-12-09",
    "strength": "Strong"
   },
   "NIKKEI": {
    "state": "BEAR",
-   "zone": "AMBER",
-   "pct": 0.6886869863841084,
-   "end": "2026-12-08",
+   "zone": "GREEN",
+   "pct": 0.8,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "NVDA": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.5854089861797426,
-   "end": "2026-12-08",
+   "pct": 0.6114181712783885,
+   "end": "2026-12-09",
    "strength": "Good"
   },
   "SILVER": {
    "state": "BEAR",
-   "zone": "RED",
-   "pct": 0.027294137602040247,
-   "end": "2026-12-08",
+   "zone": "AMBER",
+   "pct": 0.682950762942022,
+   "end": "2026-12-09",
    "strength": "Poor"
   },
   "SMH": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.2431067051410184,
-   "end": "2026-12-08",
+   "pct": 0.25628903450023044,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "SPX": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.2768401741722233,
-   "end": "2026-12-08",
+   "pct": 0.3150697924218545,
+   "end": "2026-12-09",
    "strength": "Good"
   },
   "TSLA": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.24379160441118009,
-   "end": "2026-12-08",
+   "pct": 0.27043246776225727,
+   "end": "2026-12-09",
    "strength": "Weak"
   },
   "WTI": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.2184474773392314,
-   "end": "2026-12-08",
+   "pct": 0.2127807129113078,
+   "end": "2026-12-09",
    "strength": "Strong"
   }
  }
