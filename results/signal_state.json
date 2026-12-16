@@ -1,6 +1,6 @@
 {
  "variant": "V17",
- "data_through": "2026-12-15",
+ "data_through": "2026-12-16",
  "markets": {
   "AAPL": {
    "state": "BULL",
@@ -26,35 +26,35 @@
   "BTC": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.2948059752298975,
-   "end": "2026-12-14",
+   "pct": 0.3240841006218511,
+   "end": "2026-12-15",
    "strength": "Weak"
   },
   "ETH": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.30117855454584863,
-   "end": "2026-12-14",
+   "pct": 0.2964107377029894,
+   "end": "2026-12-15",
    "strength": "Poor"
   },
   "EWS": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.34029261442652836,
+   "pct": 0.34029118818705895,
    "end": "2026-12-15",
    "strength": "Good"
   },
   "FTSE": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4633753660411941,
+   "pct": 0.4633101183623973,
    "end": "2026-12-15",
    "strength": "Fair"
   },
   "GOLD": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.48546074591687205,
+   "pct": 0.485168367638958,
    "end": "2026-12-14",
    "strength": "Poor"
   },
@@ -67,78 +67,78 @@
   },
   "HK0005": {
    "state": "BULL",
-   "zone": "AMBER",
-   "pct": 0.69,
-   "end": "2026-12-15",
-   "strength": "Fair"
+   "zone": "RED",
+   "pct": 0.85,
+   "end": "2026-12-16",
+   "strength": "Weak"
   },
   "HK0388": {
    "state": "BEAR",
    "zone": "AMBER",
    "pct": 0.69,
-   "end": "2026-12-15",
+   "end": "2026-12-16",
    "strength": "Weak"
   },
   "HK0700": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.20173046298231412,
-   "end": "2026-12-15",
+   "pct": 0.18917687852957799,
+   "end": "2026-12-16",
    "strength": "Fair"
   },
   "HK0939": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.69,
-   "end": "2026-12-15",
+   "pct": 0.6621786618909078,
+   "end": "2026-12-16",
    "strength": "Fair"
   },
   "HK0941": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4518440789020259,
-   "end": "2026-12-15",
+   "pct": 0.4535148671839398,
+   "end": "2026-12-16",
    "strength": "Weak"
   },
   "HK1800": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.055815486888439625,
-   "end": "2026-12-15",
+   "pct": 0.05632699032913879,
+   "end": "2026-12-16",
    "strength": "Fair"
   },
   "HK1810": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.15179147869713594,
-   "end": "2026-12-15",
+   "pct": 0.13673944854865194,
+   "end": "2026-12-16",
    "strength": "Poor"
   },
   "HK9988": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.064859604578404,
-   "end": "2026-12-15",
+   "pct": 0.06276661555368557,
+   "end": "2026-12-16",
    "strength": "Fair"
   },
   "HSI": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.6874407918734823,
-   "end": "2026-12-14",
+   "pct": 0.6783134547440146,
+   "end": "2026-12-16",
    "strength": "Fair"
   },
   "KOSPI": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.1317102133442889,
-   "end": "2026-12-14",
+   "pct": 0.06734927416105563,
+   "end": "2026-12-16",
    "strength": "Good"
   },
   "META": {
    "state": "BULL",
    "zone": "GREEN",
-   "pct": 0.2651271279741959,
+   "pct": 0.265186544081297,
    "end": "2026-12-15",
    "strength": "Strong"
   },
@@ -166,8 +166,8 @@
   "NIKKEI": {
    "state": "BEAR",
    "zone": "AMBER",
-   "pct": 0.48763567242838113,
-   "end": "2026-12-14",
+   "pct": 0.5204426687865493,
+   "end": "2026-12-16",
    "strength": "Weak"
   },
   "NVDA": {
@@ -187,28 +187,28 @@
   "SMH": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.23687796474439426,
+   "pct": 0.23686769258636287,
    "end": "2026-12-15",
    "strength": "Weak"
   },
   "SPX": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.08141091657864197,
+   "pct": 0.07954901069967923,
    "end": "2026-12-15",
    "strength": "Good"
   },
   "TSLA": {
    "state": "BEAR",
    "zone": "RED",
-   "pct": 0.1907847321088224,
+   "pct": 0.19078216786691304,
    "end": "2026-12-15",
    "strength": "Weak"
   },
   "WTI": {
    "state": "BULL",
    "zone": "AMBER",
-   "pct": 0.4292405746051287,
+   "pct": 0.4290070119757865,
    "end": "2026-12-15",
    "strength": "Strong"
   }
